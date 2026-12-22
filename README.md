@@ -22,3 +22,4 @@ main file `app.py`. Add `GEMINI_API_KEY` in the app's Secrets settings.
 ## Limitations
 This prototype does not fetch live weather, market prices, farm sensor data,
 or independently diagnose crop problems. Verify important advice locally.
+link of the app  AgroNova AI — Smart Farming Assistant is -https://fa2-smart-farming-app-dqhodq7f6mzbpsdgfbysiz.streamlit.app/
